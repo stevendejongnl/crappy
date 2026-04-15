@@ -29,7 +29,7 @@ Because **Crappy is a spiritual successor to Microsoft Clippy** (1997), we decid
 
 ## Viewing
 
-The site is hosted at: **https://stevendejong.github.io/crappy/**
+The site is hosted at: **https://stevendejongnl.github.io/crappy/**
 
 ## Customization
 
