@@ -17,23 +17,7 @@ from PyQt6.QtWidgets import (
     QApplication, QWidget, QSystemTrayIcon, QMenu, QGraphicsOpacityEffect
 )
 
-MESSAGES = [
-    "It looks like you're working. Would you like help ignoring that?",
-    "Did you know? I appear randomly. There is no escape.",
-    "I've been watching you work all day. From a professional standpoint, obviously.",
-    "It looks like you're alive! Would you like help with that?",
-    "Fun fact: clicking me makes me go away. Knowing this doesn't always help.",
-    "It looks like you're staring at the screen. Very productive.",
-    "Did you know? 73% of statistics are made up on the spot.",
-    "It looks like you're avoiding that task you've been putting off since Tuesday.",
-    "Fun tip: I appear randomly. There is no escape. There was no escape.",
-    "It looks like you might be thinking about lunch. I'm always thinking about lunch.",
-    "Did you know? The original Clippy was retired in 2007. I am what came after.",
-    "It looks like you need a break. Me too. Let's suffer together.",
-    "Fun fact: You can't get rid of me. Well, you can close the app, but I'll be back.",
-    "It looks like you're reading a message from Crappy. How's that going for you?",
-    "Did you know? I serve absolutely no purpose. And yet here I am.",
-]
+from messages import MESSAGES
 
 
 class CrappyWidget(QWidget):
