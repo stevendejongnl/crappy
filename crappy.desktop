@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Crappy
+Comment=The Useless Messenger - A floating desktop assistant
+Exec=python3 %INSTALL_PATH%/crappy.py
+Icon=crappy
+Terminal=false
+Categories=Utility;
+StartupNotify=true
+X-GNOME-Autostart-enabled=false

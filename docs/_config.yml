@@ -1,0 +1,7 @@
+# GitHub Pages configuration for CRAPPY
+theme: jekyll-theme-minimal
+title: CRAPPY - The Useless Messenger
+description: A floating desktop assistant that randomly pops up with unhelpful advice
+show_downloads: false
+
+# Keep it minimal - we're using our own HTML
